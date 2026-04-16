@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fce4ec;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff0f5;
+    border-radius: 20px;
+    padding: 35px;
+    width: 450px;
+    box-shadow: 0 8px 24px rgba(255, 182, 203, 0.4);
+    border: 2px solid #f7c5d5;
+}
+
+h1 {
+    text-align: center;
+    color: #c47a9a;
+    margin-bottom: 25px;
+    font-size: 1.6rem;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #b8dff0;
+    border-radius: 10px;
+    font-size: 1rem;
+    margin-bottom: 12px;
+    background-color: #f0f8ff;
+    color: #5a8fa8;
+    outline: none;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: #f7a8c0;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #b8dff0;
+    border-radius: 10px;
+    font-size: 1rem;
+    margin-bottom: 12px;
+    background-color: #f0f8ff;
+    color: #5a8fa8;
+    outline: none;
+}
+
+input::placeholder {
+    color: #a8cfe0;
+}
+
+input:focus {
+    border-color: #f7a8c0;
+}
+
+.btnAjouter {
+    width: 100%;
+    padding: 12px;
+    background-color: #f7c5d5;
+    border: none;
+    border-radius: 10px;
+    color: #a05070;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 12px;
+    transition: background-color 0.2s;
+}
+
+.btnAjouter:hover {
+    background-color: #f0a8bf;
+}
+
+.btnReset {
+    width: 100%;
+    padding: 12px;
+    background-color: #cce8f7;
+    border: none;
+    border-radius: 10px;
+    color: #4a89a8;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.btnReset:hover {
+    background-color: #aed6ef;
+}
+
+.message {
+    text-align: center;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    min-height: 20px;
+    color: #c47a9a;
+}
+
+p {
+    text-align: center;
+    color: #8ab8d0;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.compteur {
+    font-weight: bold;
+    color: #c47a9a;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+li {
+    background-color: #f0f8ff;
+    border: 2px solid #b8dff0;
+    border-radius: 10px;
+    padding: 10px 15px;
+    color: #5a8fa8;
+    font-size: 0.95rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li button {
+    background-color: #f7c5d5;
+    border: none;
+    border-radius: 8px;
+    color: #a05070;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+li button:hover {
+    background-color: #f0a8bf;
+}

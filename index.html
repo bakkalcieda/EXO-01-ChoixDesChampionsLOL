@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src ="script/script.js"></script>
+</head>
+<body>  
+<div class="container">
+        <h1>⚔️ Compose ton équipe</h1>
+
+        <!-- le select généré en js -->
+        <select class="selectChampion">
+            <option value="">-- Choisir dans la liste --</option>
+        </select>
+
+        <!-- input pour taper manuellement -->
+        <input type="text" class="inputChampion" placeholder="Ou tape un nom manuellement...">
+
+        <button class="btnAjouter">Ajouter au roster</button>
+
+        <!-- message d'erreur ou de succès -->
+        <p class="message"></p>
+
+        <!-- compteur -->
+        <p>Roster : <span class="compteur">0</span>/5 champions</p>
+
+        <!-- liste des champions du roster -->
+        <ul class="liste-champions"></ul>
+
+        <button class="btnReset">Réinitialiser</button>
+    </div>
+
+
+</body>
+</html>
